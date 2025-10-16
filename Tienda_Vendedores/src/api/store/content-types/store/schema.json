@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "stores",
+  "info": {
+    "singularName": "store",
+    "pluralName": "stores",
+    "displayName": "Store"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "Name": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "Addres": {
+      "type": "text",
+      "required": true,
+      "unique": true,
+      "maxLength": 50,
+      "minLength": 1
+    },
+    "Phone": {
+      "type": "string",
+      "required": true,
+      "unique": true,
+      "maxLength": 13,
+      "minLength": 1
+    },
+    "Email": {
+      "type": "email",
+      "required": true,
+      "unique": true
+    },
+    "FK_sellers": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::seller.seller",
+      "mappedBy": "FK_store"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# // VISTA EN DONDE SE MU7ESTRA LA TIENADA CON LOS VENDEDORES
+# GET http://localhost:1337/api/stores?populate=FK_sellers
+GET http://localhost:1337/api/stores/numberSeller
+Authorization: bearer 585d8524fb8b3c250c15127b07fb20420c42b54bd8e8a1bed969669d5ae7d3c0d0b466ac6ec79855207ffec2d0c9f74b43bfd1bd691e36c0cbff15d3febc82431ce5d6e091b699d22167bfab1f0905968e6cf969f8b494a83d98ef24d00cf04815288012a375b75262bbc26202100b4007cf15dc233d8944b8806d074e8aaf5e
+Content-Type: application/json

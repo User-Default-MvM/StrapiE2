@@ -1,0 +1,7 @@
+GET http://localhost:1337/api/sellers
+Authorization: bearer 06bd60118a3ce151982d6da05effb1950c5826c6e4eb6d5a1091844581ca5fa8636263a4d3e0a4f777872550cacf5a739ddb7e39004f70195c0e647761e45eca6818991f63c644552c4bf2cbc47cfcc645fd551e9488e4698af3150ca4976e11e501d53597f475ea0615f5ad02f9aa4fe85a1057f5f9d8ef13396cdfd69da6d0
+Content-Type: application/json
+
+
+// view en donde podemos ver los vendedores de una tienda especifica
+# GET http://localhost:1337/api/sellers?filters[FK_store][documentId][$eq]=xuebui3x9aaw1ynygd00r50c
